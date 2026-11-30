@@ -8,7 +8,7 @@
     <a href="https://rakshittips.github.io/MRkeyboard/">Live Website</a> ·
     <a href="https://t.me/Mr_Rakshit_2_0">Download APK (Telegram)</a> ·
     <a href="https://t.me/Mr_Rakshit_2_0/984">iOS Emojis TTF</a> ·
-    <a href="https://rakshittips.github.io">Official Website</a>
+    <a href="https://rakshittips.github.io/Rakshittips/index.html">Official Website</a>
   </p>
 </div>
 
@@ -43,7 +43,7 @@
 **Rakshit Dhakariya** — **Rakshittips (`Mr_Rakshit_2.0`)**  
 Creator & Developer of MRkeyboard
 
-- **Official Website:** https://rakshittips.github.io
+- **Official Website:** https://rakshittips.github.io/Rakshittips/index.html
 - **Telegram Channel:** https://t.me/Mr_Rakshit_2_0
 - **GitHub Profile:** https://github.com/Rakshittips
 - **Support & Donate (UPI):** `rakshitdhakariya6@oksbi`
