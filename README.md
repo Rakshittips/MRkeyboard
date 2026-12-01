@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://rakshittips.github.io/MRkeyboard/">Live Website</a> ·
-    <a href="https://t.me/Mr_Rakshit_2_0">Download APK (Telegram)</a> ·
+    <a href="https://devuploads.com/awxdyhtfaodc">Download APK</a> ·
     <a href="https://t.me/Mr_Rakshit_2_0/984">iOS Emojis TTF</a> ·
     <a href="https://rakshittips.github.io/Rakshittips/index.html">Official Website</a>
   </p>
@@ -33,7 +33,7 @@
 
 ## How to Install
 
-1. Download the **MRkeyboard APK** from the [official Telegram channel](https://t.me/Mr_Rakshit_2_0) and open it.
+1. Download the [MRkeyboard APK](https://devuploads.com/awxdyhtfaodc) and open it.
 2. Allow installs from this source if Android prompts you.
 3. Open **MRkeyboard** and enable it in your Android keyboard settings.
 4. Select **MRkeyboard** as your active input method and start typing.
